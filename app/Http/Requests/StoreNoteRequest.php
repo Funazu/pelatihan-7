@@ -24,7 +24,7 @@ class StoreNoteRequest extends FormRequest
     {
         return [
             'title'=>'required|string|max:100',
-            'content'=>'required|string'
+            'isi'=>'required|string'
         ];
     }
 }
